@@ -80,6 +80,6 @@ src/main/java/
 ---
 
 ## 👨‍💻 Author
-**Humoyun Saydullayev**  
+**Khumoyun Saydullayev**  
 Master's Degree Project in Data Management - KIUT  
 GitHub: [@HumoyunSaydullayev](https://github.com/HumoyunSaydullayev)
