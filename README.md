@@ -72,7 +72,7 @@ src/main/java/
    - Create a database (e.g. `covid_db`) and configure credentials in `src/main/java/Classes/Database.java`.
 2. **Build and Run with Maven:**
    ```bash
-   git clone https://github.com/HumoyunSaydullayev/Covid19-Vaccination-Management-System.git
+   git clone https://github.com/KhumoyunSaydullayev/Covid19-Vaccination-Management-System.git
    cd Covid19-Vaccination-Management-System
    mvn clean javafx:run
    ```
@@ -82,4 +82,4 @@ src/main/java/
 ## 👨‍💻 Author
 **Khumoyun Saydullayev**  
 Master's Degree Project in Data Management - KIUT  
-GitHub: [@HumoyunSaydullayev](https://github.com/HumoyunSaydullayev)
+GitHub: [@KhumoyunSaydullayev](https://github.com/KhumoyunSaydullayev)
